@@ -1,62 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Hello World!</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      margin: 20px;
-      background-color: #f5f5f5;
-      color: #333;
-    }
-    .container {
-      max-width: 800px;
-      margin: auto;
-      background: #fff;
-      padding: 20px;
-      border-radius: 8px;
-      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-    }
-    h1 {
-      text-align: center;
-      color: #0056b3;
-    }
-    .profile-pic {
-      display: block;
-      margin: 20px auto;
-      border-radius: 50%;
-      width: 150px;
-      height: 150px;
-      object-fit: cover;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vasilis Koutsimpelas · Projects</title>
+<meta name="description" content="BSc Artificial Intelligence (University of Groningen). Software, cloud and network projects.">
+<style>
+  :root { --ink:#16181d; --muted:#5b6170; --line:#e4e6eb; --bg:#fbfbfa; --accent:#1f5fd6; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width:760px; margin:0 auto; padding:64px 24px 80px; }
+  h1 { font-size:2rem; line-height:1.2; margin:0 0 8px; letter-spacing:-0.01em; }
+  .lead { color:var(--muted); margin:0 0 20px; max-width:60ch; }
+  .links a { margin-right:18px; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  h2 { font-size:.8rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:56px 0 8px; }
+  article { padding:22px 0; border-top:1px solid var(--line); }
+  article h3 { margin:0 0 4px; font-size:1.15rem; }
+  article p { margin:6px 0; }
+  .meta { color:var(--muted); font-size:.9rem; }
+  .tags { font-size:.85rem; color:var(--muted); }
+  footer { margin-top:56px; color:var(--muted); font-size:.85rem; }
+</style>
 </head>
 <body>
-  <div class="container">
-    <h1>Welcome to Vasilis Koutsimpelas' Page!</h1>
-    <img src="https://via.placeholder.com/150" alt="Vasilis Koutsimpelas" class="profile-pic">
-    <p>Hello! My name is <strong>Vasilis Koutsimpelas</strong>, and I am a third-year computer science student at the University of Groningen. I have a strong passion for artificial intelligence and software development. My primary focus is on building efficient algorithms and contributing to open-source projects.</p>
-    
-    <h2>My Interests</h2>
-    <ul>
-      <li><strong>Artificial Intelligence</strong>: Working on projects involving machine learning and neural networks.</li>
-      <li><strong>Web Development</strong>: Developing modern, user-friendly web applications using HTML, CSS, and JavaScript.</li>
-      <li><strong>Software Engineering</strong>: Designing and implementing scalable software systems.</li>
-    </ul>
-    
-    <h2>Current Projects</h2>
-    <p>Currently, I am working on a project that uses reinforcement learning to improve decision-making in robotics. I am also involved in a team developing an app that provides personalized route recommendations using AI.</p>
-    
-    <h2>Contact Me</h2>
-    <p>If you want to collaborate or learn more about my work, feel free to reach out!</p>
-    <p>Email: <a href="mailto:vasilis.k@example.com">vasilis.k@example.com</a></p>
-    <p>LinkedIn: <a href="#">linkedin.com/in/vasilis-koutsimpelas</a></p>
-  </div>
+<main>
+  <h1>Vasilis Koutsimpelas</h1>
+  <p class="lead">BSc Artificial Intelligence, University of Groningen. I build practical software for real businesses and have worked hands-on with networks and security systems.</p>
+  <p class="links">
+    <a href="https://github.com/programming-vasilis-48">GitHub</a>
+    <a href="https://www.linkedin.com/in/vasilis-koutsimpelas-a53092269">LinkedIn</a>
+  </p>
 
-  <!-- Botpress Webchat Scripts -->
-  <script src="https://cdn.botpress.cloud/webchat/v2.2/inject.js"></script>
-  <script src="https://files.bpcontent.cloud/2024/10/31/00/20241031002041-N3D8T6OB.js"></script>
+  <h2>Projects</h2>
+
+  <article>
+    <h3><a href="https://github.com/programming-vasilis-48/ergani-tauri">Ergani Schedule Manager</a></h3>
+    <p class="meta">Desktop app · built alone · used by 4 businesses</p>
+    <p>Greek law requires employers to declare staff schedules in ERGANI, the Ministry of Labour's register. The app downloads the planned schedule, compares it shift by shift with the hours actually worked, and flags extra or missing hours, night, Sunday and holiday work before anything is submitted. In use at a car repair shop, a security company and two accounting offices.</p>
+    <p class="tags">TypeScript · React · Tauri (Rust) · Python · pandas · Selenium · GitHub Actions</p>
+  </article>
+
+  <article>
+    <h3><a href="https://github.com/programming-vasilis-48/Story_project">Emotional text-to-speech in human-robot storytelling</a></h3>
+    <p class="meta">BSc thesis · University of Groningen · 2025</p>
+    <p>Experiment software for a QTrobot humanoid robot: an LLM writes the story, the robot tells it in an emotional or a flat voice, and the camera records the listener. A py-feat computer-vision pipeline scored the facial expressions; the emotional voice strongly increased happy expressions (Cohen's d = 1.36).</p>
+    <p class="tags">Python · ROS · LLM APIs · OpenAI TTS · Whisper · py-feat · statistics · HPC</p>
+  </article>
+
+  <article>
+    <h3><a href="https://e-account.gr">e-account.gr</a></h3>
+    <p class="meta">Website for an accounting &amp; tax office</p>
+    <p>Rebuilt a 2014 website as a fast bilingual (Greek / English) static site, kept the old URLs working with redirects, added a contact form and set up automatic deployment to the client's hosting.</p>
+    <p class="tags">Astro · Tailwind CSS · Netlify · FTPS deploy · PHP</p>
+  </article>
+
+  <article>
+    <h3><a href="https://alphaaspissecurity.gr">Alpha Aspis Security</a></h3>
+    <p class="meta">Website for a security company</p>
+    <p>Company website with services, company profile and contact pages.</p>
+    <p class="tags">HTML · CSS · JavaScript</p>
+  </article>
+
+  <article>
+    <h3><a href="https://github.com/programming-vasilis-48/Confusion_project">QTrobot confusion detection</a></h3>
+    <p class="meta">Robotics · computer vision</p>
+    <p>ROS system that watches a person's face during a conversation with the robot, estimates whether they are confused, and picks a repair strategy (clarify, simplify, show a visual, check engagement or change topic).</p>
+    <p class="tags">Python · ROS Noetic · OpenCV · Docker</p>
+  </article>
+
+  <footer>Based in Groningen, Netherlands.</footer>
+</main>
 </body>
 </html>
